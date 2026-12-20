@@ -1,6 +1,10 @@
 {
-  "image": "mcr.microsoft.com/openjdk/jdk@sha256:4a7054bb929f97b1ba73bda10cbd3d3b51904936b3388303832022af618d4e60",
+  "image": "mcr.microsoft.com/dotnet/sdk@sha256:75e4e163eab3277548a21815b44d3ac4aef3ecfd86150ab7543ba9074555dc2e",
+  "install": [
+    {"name": "Restore", "directory": ".", "argv": ["dotnet", "restore", "--locked-mode"]}
+  ],
+  "locks": ["packages.lock.json"],
   "checks": [
-    {"name": "Java slug tests", "directory": ".", "argv": ["java", "Check.java"]}
+    {"name": "Slug tests", "directory": ".", "argv": ["dotnet", "run", "--no-restore"]}
   ]
 }
