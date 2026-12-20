@@ -1,0 +1,6 @@
+{
+  "image": "mcr.microsoft.com/openjdk/jdk@sha256:4a7054bb929f97b1ba73bda10cbd3d3b51904936b3388303832022af618d4e60",
+  "checks": [
+    {"name": "Java slug tests", "directory": ".", "argv": ["java", "Check.java"]}
+  ]
+}
